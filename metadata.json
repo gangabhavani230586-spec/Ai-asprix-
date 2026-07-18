@@ -1,0 +1,6 @@
+{
+  "name": "Asprix AI NEET Prep",
+  "description": "Asprix is an advanced, NCERT-focused AI study ecosystem for NEET aspirants, with smart analytics, interactive mock exams, custom revision planners, and personal tutor support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
